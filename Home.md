@@ -3,7 +3,6 @@
 Here you can find all the information you need to use our LUA API.
 
 ### Guides & Tutorials
-- **[Navigation Mesh] (http://mmominion.com/Thread-Tutorial-Navigation-Mesh--7072)**
 - **[Additional Lua Modules] (http://mmominion.com/Forum-LUA-Modules-Addons)**
 
 ### Where can I ask questions?
