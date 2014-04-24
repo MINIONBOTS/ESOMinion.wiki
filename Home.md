@@ -3,7 +3,7 @@
 Here you can find all the information you need to use our LUA API.
 
 ### Guides & Tutorials
-- **[Additional Lua Modules] (http://mmominion.com/Forum-LUA-Modules-Addons)**
+- **[Additional Lua Modules] (http://mmominion.com/Forum-LUA-Modules-Addons--133)**
 
 ### Where can I ask questions?
 - **[MMOMinion Forums](http://mmominion.com/index.php)**
