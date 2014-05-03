@@ -3,7 +3,7 @@
 
 ---
 ### RenderManager Functions
-
+<dl>
   <dt>RenderManager:AddObject(t)</dt>
   <dd>t beeing a table of multiple 3d points, returns an index to keep track of the object created.</dd>
 - Example:
@@ -39,3 +39,4 @@ local t = {
 
   <dt>RenderManager:RemoveAllObjects()</dt>
   <dd>Clear the whole draw list, please be aware that this also clears everything else that should get drawn by other modules.</dd>
+</dl>
