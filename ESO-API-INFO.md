@@ -39,7 +39,7 @@ function MyLuaHandlerFunc(...)
     local numArgs = #args
 
     for i=1,#args do
-       d(args[i])
+       d(args[i])   -- d() is the debug print func of minion
     end
 end
 -- The example output will be:
