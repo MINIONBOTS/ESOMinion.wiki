@@ -46,17 +46,17 @@ end
   <dt>dead</dt>
   <dd>Returns Entities with health == 0.</dd>
 
-  <dt>aggressive</dt>
+  <dt>hostile</dt>
   <dd>Returns aggressive Entities</dd>
 
   <dt>friendly</dt>
   <dd>Returns friendly Entities</dd>
 
-  <dt>incombat</dt>
-  <dd>Returns Entities which are incombat</dd>
+  <dt>nocritter</dt>
+  <dd>Returns Entities which are no critters</dd>
 
-  <dt>notincombat</dt>
-  <dd>Returns Entities which are not in combat</dd>
+  <dt>interacttype=xxx</dt>
+  <dd>Returns Entities with interacttype xxx</dd>
 
   <dt>onmesh</dt>
   <dd>Returns Entities which are on the navigation mesh.</dd>
@@ -78,10 +78,7 @@ end
 
   <dt>type=number</dt>
   <dd>Returns Entities with the enum <a href="Enumerations#entitytype">ENTITYTYPE</a> "number"</dd>
-
-  <dt>chartype=number</dt>
-  <dd>Returns Entities with the enum <a href="Enumerations#charactertype">CHARACTERTYPE</a>"number"</dd>
-
+  
   <dt>contentid=number</dt>
   <dd>Returns Entities which have the given contentID, this can be used to search for specific NPCs/Enemies/Targets. Has been changed to also accept a list of content id's separated by a semicolon.
 </dd>
@@ -99,21 +96,24 @@ end
   <dt>attackable</dt>
   <dd>Returns Entities which you can attack.</dd>
 
-  <dt>ownerid=number</dt>
-  <dd>Returns the Entity which has an owner with the ID "number". This can be used to get for ex. the Pet from the Player</dd>
+  <dt>targetable</dt>
+  <dd>Returns Entities which you can target.</dd>
 
-  <dt>fateid=number</dt>
-  <dd>Returns Entities which belong to the fate with the ID "number".</dd>
+  <dt>isvendor</dt>
+  <dd>Returns Entities which are vendors.</dd>
+
+  <dt>npc</dt>
+  <dd>Returns Entities which are npcs.</dd>
+ 
+  <dt>player</dt>
+  <dd>Returns Entities which are players.</dd>
 
   <dt>distanceto=number</dt>
   <dd>Calculates every distance-filter towards the entityID passed as "number" instead of the player.</dd>
   
   <dt>clustered=number</dt>
   <dd>Returns the enemy who has the most enemies around him up to a distance of "number", use this to get the best AOE target.</dd>
-  
-  <dt>myparty</dt>
-  <dd>Returns Entities which belong to your party. Works only when they are close enough and on the same map!.</dd>
-
+ 
 </dl>
 
 
