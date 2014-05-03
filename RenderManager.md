@@ -3,10 +3,11 @@
 
 ---
 ### RenderManager Functions
-
+<dl>
   <dt>RenderManager:AddObject(t)</dt>
   <dd>t beeing a table of multiple 3d points, returns an index to keep track of the object created.</dd>
 - Example:
+
 ```lua
 local pos = marker:GetPosition()
 local color = 1 -- red
@@ -28,9 +29,9 @@ local t = {
         [10] = { pos.x-s, pos.y+s+h, pos.z+s, color },
         [11] = { pos.x-s, pos.y+s+h, pos.z-s, color  },	
         [12] = { pos.x,   pos.y-s+h,   pos.z, color  },
-    }
-    
+    }    
     local id = RenderManager:AddObject(t)
+
 ```
   
   <dt>RenderManager:RemoveObject(id)</dt>
