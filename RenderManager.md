@@ -13,6 +13,8 @@
   <dt>RenderManager:RemoveAllObjects()</dt>
   <dd>Clear the whole draw list, please be aware that this also clears everything else that should get drawn by other modules.</dd>
 
+</dl>
+
 ```lua
 local pos = marker:GetPosition()
 local color = 1 -- red
@@ -39,5 +41,3 @@ local t = {
 
 ```
   
-
-</dl>
