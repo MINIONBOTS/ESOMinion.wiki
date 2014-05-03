@@ -13,3 +13,4 @@
   - [[Enumerations]]
   - [[EntityList]]
   - [[NavigationManager]]
+  - [[Player]]
