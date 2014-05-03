@@ -27,7 +27,26 @@ NOTES:
 ##3. Registering for ESO API Events:
 To register your Minion Lua code for an ESO API Event, you have to do two steps, first tell Minion to register for that Event and secondly setup a event handler function in your minion code. Example:
 ```
-local powerType = g("POWERTYPE_MAGICKA") --returns the int value of the global  slotIndex)
+-- 1st Tell Minion to Register for the ESO Event:
+RegisterForEvent("EVENT_STEALTH_STATE_CHANGED", true)
+
+-- 2nd Register a handler on Minion-lua side, you NEED to add "GAME_" at the beginning of your event!!
+RegisterEventHandler("GAME_EVENT_STEALTH_STATE_CHANGED",MyLuaHandlerFunc)
+
+-- 3rd Handle the event:
+function MyLuaHandlerFunc(...)
+    local args = { ... }
+    local numArgs = #args
+
+    for i=1,#args do
+       d(args[i])
+    end
+end
+-- The example output will be:
+12345 -- the internal event ID
+"GAME_EVENT_STEALTH_STATE_CHANGED"  -- the event name
+"player" -- unitTag , 1st returned arg of the event
+2  -- stealthState , 2nd returned result of the event
 ```
 NOTES: 
 - Please check out the included LuaMods/globals.lua file for all already registered Events
