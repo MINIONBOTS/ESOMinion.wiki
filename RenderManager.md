@@ -8,7 +8,7 @@
   <dd>t beeing a table of multiple 3d points, returns an index to keep track of the object created.</dd>
 - Example:
 
-```lua
+```
 local pos = marker:GetPosition()
 local color = 1 -- red
 local s = 1 -- size
