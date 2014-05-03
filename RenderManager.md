@@ -6,9 +6,14 @@
 <dl>
   <dt>RenderManager:AddObject(t)</dt>
   <dd>t beeing a table of multiple 3d points, returns an index to keep track of the object created.</dd>
-- Example:
 
-```
+  <dt>RenderManager:RemoveObject(id)</dt>
+  <dd>Removes the object from the list to be drawn by its ID.</dd>
+
+  <dt>RenderManager:RemoveAllObjects()</dt>
+  <dd>Clear the whole draw list, please be aware that this also clears everything else that should get drawn by other modules.</dd>
+
+```lua
 local pos = marker:GetPosition()
 local color = 1 -- red
 local s = 1 -- size
@@ -34,9 +39,5 @@ local t = {
 
 ```
   
-  <dt>RenderManager:RemoveObject(id)</dt>
-  <dd>Removes the object from the list to be drawn by its ID.</dd>
 
-  <dt>RenderManager:RemoveAllObjects()</dt>
-  <dd>Clear the whole draw list, please be aware that this also clears everything else that should get drawn by other modules.</dd>
 </dl>
