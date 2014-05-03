@@ -1,9 +1,9 @@
- - [Wiki home](https://github.com/MMOMinion/ESOinion/wiki)
+ - [Wiki home](https://github.com/MINIONBOTS/ESOMinion/wiki)
 
 ***
 
 - Getting Started
-  - [[ESO API]]
+  - [[ESO API INFO]]
   - [[AI Framework]]
   
 - API Samples
