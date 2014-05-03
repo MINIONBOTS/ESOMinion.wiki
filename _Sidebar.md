@@ -12,3 +12,4 @@
 - API Documentation
   - [[Enumerations]]
   - [[EntityList]]
+  - [[NavigationManager]]
