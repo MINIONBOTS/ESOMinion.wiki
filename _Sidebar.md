@@ -10,6 +10,7 @@
   - [[Sample #1]]
 
 - API Documentation
+  - [[AbilityManager]]
   - [[Enumerations]]
   - [[EntityList]]
   - [[NavigationManager]]
