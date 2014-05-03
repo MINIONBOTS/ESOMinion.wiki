@@ -77,7 +77,7 @@ end
   <dd>Returns the Entity with the shortest path (navigation path, not direct distance!).</dd>
 
   <dt>type=number</dt>
-  <dd>Returns Entities with the enum <a href="Enumerations#entitytype">ENTITYTYPE</a> "number"</dd>
+  <dd>Returns Entities with the enum <a href="Enumerations#entitytype">UNIT_TYPE</a> "number"</dd>
   
   <dt>contentid=number</dt>
   <dd>Returns Entities which have the given contentID, this can be used to search for specific NPCs/Enemies/Targets. Has been changed to also accept a list of content id's separated by a semicolon.
