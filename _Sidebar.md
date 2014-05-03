@@ -15,3 +15,4 @@
   - [[EntityList]]
   - [[NavigationManager]]
   - [[Player]]
+  - [[RenderManager]]
