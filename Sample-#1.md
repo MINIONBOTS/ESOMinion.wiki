@@ -29,6 +29,7 @@ mymodule.lastticks = 0
 -- Initializing function, we create a new Window for our module that has 1 button and 1 field to display data:
 function mymodule.ModuleInit()
     GUI_NewWindow("MyNewWindow",50,50,100,50);
+    GUI_NewCheckbox("MyNewWindow","Running","gRunning")
     GUI_NewButton("MyNewWindow","Toggle","MYMODULE.TOGGLE");
     GUI_NewField("MyNewWindow","HP:","hpvalue");
 end
@@ -36,6 +37,8 @@ end
 -- The function that gets called when the button is pressed:
 function mymodule.ToggleRun()
     mymodule.running = not mymodule.running
+    gRunning = mymodule.running and "1" or "0"
+    GUI_RefreshWindow("MyNewWindow")
 end
 
 -- The Mainloop function, gets called all the time by FFXIVMinion:
@@ -46,7 +49,8 @@ function mymodule.OnUpdateHandler( Event, ticks )
         if (Player.alive) then
             hpvalue = tostring(Player.health.current)
         end
-    end        
+    end   
+    GUI_RefreshWindow("MyNewWindow")
 end
 
 -- Registering the Events
