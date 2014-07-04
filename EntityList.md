@@ -113,7 +113,12 @@ end
   
   <dt>clustered=number</dt>
   <dd>Returns the enemy who has the most enemies around him up to a distance of "number", use this to get the best AOE target.</dd>
+
+ <dt>noplayersaround=number</dt>
+  <dd>excludes entities with other players around within a distance of "number".</dd>
  
+ <dt>blacklisted</dt>
+  <dd>Also returns entities that have been blacklisted</dd>
 </dl>
 
 
@@ -130,3 +135,14 @@ end
   <dt>:Get(number)</dt>
   <dd>Returns Entity from the EntityList which has the EntityID "number". If that Entity does not exist, an empty table will be returned.</dd>
 </dl>
+
+<dl>
+  <dt>:AddToBlacklist(EntityID,Duration)</dt>
+  <dd>Adds the entity with the passed entityid to the blacklist for the duration (in seconds). if duration is 0, the entity will be permanently blackliste</dd>
+</dl>
+
+<dl>
+  <dt>:RemoveFromBlacklist(EntityID)</dt>
+  <dd>Removes the entity with the passed entityid from the blacklist.</dd>
+</dl>
+
