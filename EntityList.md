@@ -146,3 +146,7 @@ end
   <dd>Removes the entity with the passed entityid from the blacklist.</dd>
 </dl>
 
+<dl>
+  <dt>:GetBlacklist()</dt>
+  <dd>returns a lua table with the blacklisted entityids as keys and the remaining blacklisting time as the value. 0 means permanent.</dd>
+</dl>
