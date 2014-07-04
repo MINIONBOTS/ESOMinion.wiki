@@ -138,7 +138,7 @@ end
 
 <dl>
   <dt>:AddToBlacklist(EntityID,Duration)</dt>
-  <dd>Adds the entity with the passed entityid to the blacklist for the duration (in seconds). if duration is 0, the entity will be permanently blackliste</dd>
+  <dd>Adds the entity with the passed entityid to the blacklist for the duration (in milliseconds). if duration is 0, the entity will be permanently blackliste</dd>
 </dl>
 
 <dl>
