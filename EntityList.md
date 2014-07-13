@@ -37,7 +37,7 @@ end
   <dt>targeting=number</dt>
   <dd>Returns Entities which target the entity with the ID "number".</dd>
 
-  <dt>los</dt>
+  <dt>lineofsight</dt>
   <dd>Returns Entities within line of sight to the player.</dd>
 
   <dt>alive</dt>
