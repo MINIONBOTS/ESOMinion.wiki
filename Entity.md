@@ -117,7 +117,7 @@ d(postable.facingangle) -- facing angle of the unit
   <dt>incombat</dt>
   <dd>Returns if the Entity is incombat(boolean).</dd>
 
-  <dt>los</dt>
+  <dt>lineofsight</dt>
   <dd>Returns if that Entity is in line of sight to the player (boolean).</dd>
 
   <dt>class</dt>
