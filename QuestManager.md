@@ -24,7 +24,7 @@
   <dt>currentcondition</dt>
   <dd>Returns the currently active Quest condition index(number).</dd>
  
-  <dt>stepcount</dt>
+  <dt>conditioncount</dt>
   <dd>Returns the total condition count for the Quest (number).</dd>
 </dl>
 
