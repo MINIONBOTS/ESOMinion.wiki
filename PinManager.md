@@ -1,6 +1,8 @@
 # PinList
 - The PinList is a lua metatable.
 - The PinList returns a lua table, where the value of each entry is an object of type <a href="Pin">PIN</a>.
+- All list indices start at 1
+- Global constants of the form X_Y_Z can be found at http://wiki.esoui.com/Constant_Values
 ---
 ### Pin Table Attributes
 - Each Pin has 3 parameters which differ based on pin type
