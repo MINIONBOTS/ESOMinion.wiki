@@ -2,7 +2,7 @@
 - The QuestManager is a lua metatable that exposes functions that return quest data from the client
 - Quest data can be returned in the form of primitives or Quest, Step, and Condition metatables
 - All list indices start at 1
-- Global constants of the form X_Y_Z can be found at http://wiki.esoui.com/Constant_Values)
+- Global constants of the form X_Y_Z can be found at http://wiki.esoui.com/Constant_Values
 ---
 ### Quest Table Attributes
 <dl>
