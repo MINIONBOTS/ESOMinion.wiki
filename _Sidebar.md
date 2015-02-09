@@ -16,6 +16,8 @@
   - [[NavigationManager]]
   - [[Player]]
   - [[RenderManager]]
+  - [[QuestManager]]
+  - [[PinManager]]
 
 - ToDo
   - [[ToDo]]
