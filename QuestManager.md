@@ -45,7 +45,7 @@
   <dd>Returns QuestCondition type (number) corresponding to global constant QUEST_CONDITION_TYPE_ </dd>
 
   <dt>iscomplete</dt>
-  <dd>Returns true if the QuestCondition has been completed and false otherwise (number).</dd>
+  <dd>Returns (bool) true if the QuestCondition has been completed and false otherwise.</dd>
 
   <dt>pos</dt>
   <dd>Returns a (table) containing the (x,y,z) position of the QuestCondition.</dd>
@@ -70,7 +70,7 @@ end
   <dt>:HasQuest(questid)</dt>
   <dd>Returns true if the Quest matching questid is in the journal and false otherwise.</dd>
 
-  <dt>:HaCompletedQuest(questid)</dt>
+  <dt>:HasCompletedQuest(questid)</dt>
   <dd>Returns true if the Quest matching questid has already been completed and false otherwise.</dd>
 
   <dt>:GetQuestId(journalindex)</dt>
