@@ -75,9 +75,6 @@ Negative Values:
   <dt>Player:Stop()</dt>
   <dd>Stops the Player from any active movement or navigation. Returns (boolean).</dd>
 
-  <dt>Player:Stop()</dt>
-  <dd>Stops the Player from any active movement or navigation. Returns (boolean).</dd>
-
   <dt>Player:IsMoving()</dt>
   <dd>If the Player is currently moving in any direction. Returns (boolean).</dd>
 
